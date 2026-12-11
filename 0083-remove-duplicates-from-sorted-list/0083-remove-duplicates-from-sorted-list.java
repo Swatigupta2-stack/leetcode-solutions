@@ -17,7 +17,7 @@ class Solution {
         temp = temp.next;
         while(temp!=null && prev.next!= null){
             if(temp.val == prev.val)
-                prev.next = prev.next.next;
+                prev.next = temp.next;
             else
                 prev = prev.next;
            
