@@ -19,7 +19,7 @@ class Solution {
             if(temp.val == prev.val)
                 prev.next = temp.next;
             else
-                prev = prev.next;
+                prev = temp;
            
         temp = temp.next;
         }
