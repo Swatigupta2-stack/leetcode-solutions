@@ -7,7 +7,7 @@ class Solution {
                 if(pos<s.length())
                 if(pos==s.length()-1) return true;
                 else pos++;
-                //if(i== t.length()-1 && pos !=s.length()-1) return false;
+               
                 
             }
         }
