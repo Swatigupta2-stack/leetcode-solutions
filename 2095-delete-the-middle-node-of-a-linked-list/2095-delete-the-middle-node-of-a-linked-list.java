@@ -24,9 +24,9 @@ class Solution {
         fast = fast.next.next;
 
       }
-      if(slow !=null){
+      
         front.next = slow.next;
-      }
+      
       
       
       return head;
