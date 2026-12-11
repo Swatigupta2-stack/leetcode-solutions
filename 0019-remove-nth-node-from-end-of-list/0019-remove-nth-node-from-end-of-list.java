@@ -19,16 +19,13 @@ class Solution {
         size++;
         temp = temp.next;
        } 
-       //if(size==1 && n==1)
-       //return null;
-
+       
        if(size==n)
        return head.next;
 
        size--;
-       
-       
-       while(front!=null){
+       while(front!=null)
+       {
         if(size== n)
         {
             prev.next = prev.next.next;
