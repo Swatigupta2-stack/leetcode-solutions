@@ -6,6 +6,7 @@ class Solution {
         for(int i = nums2.length - 1; i >= 0; i--){
             while(!st.isEmpty() && nums2[i] >= st.peek())
             st.pop();
+            
             map.put(nums2[i],
             st.isEmpty()? -1: st.peek() );
             st.push(nums2[i]);
