@@ -7,12 +7,12 @@ class Solution {
 
         for (int right = 0; right < n; right++) {
             
-            freq[s.charAt(right) - 'A']++;
+            freq[s.charAt(right) - 'A']++; //mind the RIGHT & ++
             maxFreq = Math.max(maxFreq, freq[s.charAt(right) - 'A']);
 
-            if ((right - left + 1) - maxFreq > k) {
+            if ((right - left + 1) - maxFreq > k) {//memorize
                 
-                freq[s.charAt(left) - 'A']--;
+                freq[s.charAt(left) - 'A']--;//mind the LEFT & --
                 left++;
             }
         }
