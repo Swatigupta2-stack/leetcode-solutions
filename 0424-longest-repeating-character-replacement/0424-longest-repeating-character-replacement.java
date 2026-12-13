@@ -12,7 +12,7 @@ class Solution {
         maxFreq = Math.max(maxFreq, freq.get(c));
         
         int windowSize = right - left + 1;
-        if (windowSize - maxFreq > k) {
+        if (windowSize - maxFreq > k) {//memorize
             char leftChar = s.charAt(left);
             freq.put(leftChar, freq.get(leftChar) - 1);
             left++;
