@@ -8,14 +8,14 @@ class Solution {
     }
     public void subfunc(int[] nums, List<List<Integer>> ans, int index, List<Integer>sublist){
        //adding the ele of sublist before removing
-       if(!ans.contains(sublist)) //CANNOT use this since TLE and all test cases did not pass
+       //if(!ans.contains(sublist)) //CANNOT use this since TLE and all test cases did not pass
         ans.add(new ArrayList<>(sublist));
        
 
         for(int i = index; i<nums.length; i++){
-           // if(i > index && nums[i] == nums[i-1]) {
-           //     continue;
-           // }
+            if(i > index && nums[i] == nums[i-1]) {
+               continue;
+            }
             sublist.add(nums[i]);
             //recursive call fro complete array
             subfunc(nums, ans, i+1,sublist);
