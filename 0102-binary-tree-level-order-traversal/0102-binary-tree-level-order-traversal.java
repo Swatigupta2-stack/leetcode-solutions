@@ -19,20 +19,20 @@ class Solution {
         List<List<Integer>> ans = new ArrayList<>();
 
         if (root == null)
-            return ans;
+   return ans;
 
         Queue<TreeNode> q = new LinkedList<>();
         q.offer(root);
 
         while (!q.isEmpty()) {
 
-            int levelSize = q.size();
+       int levelSize = q.size();
             List<Integer> level = new ArrayList<>();
 
             for (int i = 0; i < levelSize; i++) {
 
                 TreeNode curr = q.poll();
-                level.add(curr.val);
+      level.add(curr.val);
 
                 if (curr.left != null)
                     q.offer(curr.left);
