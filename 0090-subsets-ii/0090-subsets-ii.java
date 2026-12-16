@@ -8,7 +8,7 @@ class Solution {
     }
     public void subfunc(int[] nums, List<List<Integer>> ans, int index, List<Integer>sublist){
        //adding the ele of sublist before removing
-       //if(!ans.contains(sublist)) //CANNOT use this since TLE and all test cases did not pass
+       //if(!ans.contains(sublist)) //CANNOT use this since beats are veryless
         ans.add(new ArrayList<>(sublist));
        
 
