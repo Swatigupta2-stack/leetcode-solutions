@@ -21,7 +21,7 @@ class Solution {
     public int height(TreeNode root){
         if(root==null) return 0;
 
-        int left = height(root.left);
+     int left = height(root.left);
         if(left==-1) return -1;
 
         int right = height(root.right);
@@ -32,3 +32,11 @@ class Solution {
         return 1+ Math.max(left, right);
     }
 }
+
+/*
+1. What is a Balanced Binary Tree?
+A tree is balanced if, for every node:
+\[
+|Height(left)-Height(right)| <=1
+\]
+*/
