@@ -27,7 +27,14 @@ class Solution {
         int right = height(root.right);
 
         diameter = Math.max(diameter, left+right);
-
-        return 1+ Math.max(left, right);
+       
+        return 1+ Math.max(left, right);//har level ppe max height ,,, incase subtrees have more height than root
     }
 }
+/*
+left+right);
+Because the longest path passing through the current node is:
+- Left subtree height + Right subtree height.
+- This counts edges, which is exactly what diameter requires.
+
+*/
