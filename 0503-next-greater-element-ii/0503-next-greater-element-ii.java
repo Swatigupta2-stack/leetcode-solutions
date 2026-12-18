@@ -9,10 +9,10 @@ class Solution {
             st.pop();
         }
         if(i<n){//note
-        if(st.isEmpty())
-        ans[index]= -1;
+        if(!st.isEmpty())
+        ans[index]= st.peek();
         else
-        ans[index] = st.peek();
+        ans[index] = -1;
         }
 
         st.push(nums[index]);
