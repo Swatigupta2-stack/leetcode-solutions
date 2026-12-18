@@ -1,14 +1,14 @@
 class Solution {
     public int[] nextGreaterElements(int[] nums) {
-        int n = nums.length;
+         int n = nums.length;
         int[] ans = new int[n];
         Stack<Integer> st = new Stack<>();
         for(int i= 2*n-1; i>=0; i--){
-            int index = i % n; //remember ths
+            int index = i % n; //note
         while(!st.isEmpty() && st.peek()<= nums[index]){
             st.pop();
         }
-        if(i<n){
+        if(i<n){//note
         if(st.isEmpty())
         ans[index]= -1;
         else
