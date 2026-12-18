@@ -3,13 +3,13 @@ class Solution {
         int row = grid.length;
         int col = grid[0].length;
         int count =0;
-        boolean[][] visited = new boolean[row][col];
+         boolean[][] visited = new boolean[row][col];
 
         for(int i=0; i<row; i++){
             for(int j=0; j<col; j++){
-            if(grid[i][j]=='1' && !visited[i][j]){
+            if(grid[i][j]=='1'){
             count++;
-            dfs(i, j, grid, visited);
+            dfs(i, j, grid);
             
             }
         }
@@ -17,29 +17,18 @@ class Solution {
         return count;
     }
 
-    void dfs(int nr, int nc, char[][] grid, boolean[][] visited){
-         int row = grid.length;
+    void dfs(int nr, int nc, char[][] grid){
+        int row = grid.length;
         int col = grid[0].length;
-        visited[nr][nc]= true;
-        int[][] directions = {
-            {-1, 0},
-            {1, 0},
-            {0, -1},
-            {0, 1}
-        };
-
-        for (int k = 0; k < 4; k++) {
-            int newRow = nr + directions[k][0];
-            int newCol = nc + directions[k][1];
-
-            if (newRow >= 0 && newRow < row &&
-                newCol >= 0 && newCol < col &&
-                grid[newRow][newCol] == '1' &&
-                !visited[newRow][newCol]) {
-
-                dfs(newRow, newCol, grid, visited);
-              }
+            if (nr < 0 || nr >= row || nc < 0 || nc >= col || grid[nr][nc] != '1') return;
+                
+                grid [nr][nc]= '*';
+                dfs(nr-1,nc,grid);
+                dfs(nr+1,nc,grid);
+                dfs(nr,nc-1,grid);
+                dfs(nr,nc+1,grid);
+              
 
       }
-    }
+    
 }
