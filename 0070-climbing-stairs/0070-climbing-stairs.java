@@ -1,0 +1,31 @@
+class Solution {
+    public int climbStairs(int n) {
+        
+    
+      int[]dp = new int[n+1];
+      Arrays.fill(dp,-1);
+      return fibnum(dp,n);
+    }
+
+    public static int fibnum(int[] dp , int n){
+        if(n==0) return 1;
+        if(n==1) return 1;
+        if(n==2) return 2;
+
+        if(dp[n] != -1){
+            return dp[n];
+        }
+        int ans = fibnum(dp, n-1)+ fibnum(dp, n-2);
+        return dp[n] = ans;
+    }
+}
+    
+/*
+class Solution {
+    public int climbStairs(int n) {
+         if(n==0 || n==1) return 1;
+         return climbStairs(n-1)+ climbStairs(n-2);
+    }
+    
+}
+*/
