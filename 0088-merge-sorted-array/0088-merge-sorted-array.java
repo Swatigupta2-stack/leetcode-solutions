@@ -13,11 +13,11 @@ class Solution {
                     j++;
                 }
             }
-            else if( j<n){
+            else if(j<n){
                 arr[k] = nums2[j];
                 j++;
             }
-            else if(i<m){
+            else{
                 arr[k] = nums1[i];
                 i++;
             }
