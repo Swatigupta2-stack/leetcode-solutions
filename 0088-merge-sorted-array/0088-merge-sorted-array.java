@@ -17,7 +17,7 @@ class Solution {
                 arr[k] = nums2[j];
                 j++;
             }
-            else if(j==n && i<m){
+            else if(i<m){
                 arr[k] = nums1[i];
                 i++;
             }
