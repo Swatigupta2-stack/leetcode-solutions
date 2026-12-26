@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0566-reshape-the-matrix) |
 | [0735-asteroid-collision](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0844-backspace-string-compare) |
@@ -673,4 +675,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0051-n-queens) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
