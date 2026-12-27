@@ -1,5 +1,5 @@
 class Solution {
-    public double[] convertTemperature(double celsius) {
-        return new double[] {celsius+273.15, celsius*1.80+32.00};
+    public double[] convertTemperature(double c) {
+        return new double[] {c+273.15, c*1.80+32.00};
     }
 }
