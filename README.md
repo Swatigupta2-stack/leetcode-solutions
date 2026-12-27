@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2469-convert-the-temperature](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/2469-convert-the-temperature) |
 ## Linked List
 |  |
 | ------- |
