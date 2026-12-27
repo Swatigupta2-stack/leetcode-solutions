@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1732-find-the-highest-altitude](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1920-build-array-from-permutation](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0566-reshape-the-matrix) |
 | [0735-asteroid-collision](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/0844-backspace-string-compare) |
+| [1920-build-array-from-permutation](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Swatigupta2-stack/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
